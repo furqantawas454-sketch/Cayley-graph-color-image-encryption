@@ -1,0 +1,5 @@
+out/
+paper/
+__pycache__/
+*.pyc
+figs/
